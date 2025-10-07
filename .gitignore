@@ -1,0 +1,64 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.log
+
+# Compiled files
+*.so
+*.dll
+*.dylib
+
+# Byte-compiled / optimized / DLL files
+*.egg
+*.egg-info/
+.eggs/
+
+# === Virtual Environments ===
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# === Jupyter / notebooks ===
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# === Data and Outputs ===
+plots/
+output/
+*.csv
+*.npy
+*.npz
+*.pkl
+*.h5
+
+# === IDE / Editor settings ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# === OS files ===
+.DS_Store
+Thumbs.db
+
+# === Test / Coverage ===
+.coverage
+.cache/
+.pytest_cache/
+htmlcov/
+
+# === Build / Distribution ===
+build/
+dist/
+*.spec
+*.manifest
+*.exe
+*.app/
+*.egg-info/
